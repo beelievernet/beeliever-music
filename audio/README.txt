@@ -7,5 +7,6 @@ Release MP3s (192k, full tag set embedded). Provenance:
 04-quis-ut-deus.mp3                  Quis ut Deus, keeper take 5
 05-behold-your-mother.mp3            Behold Your Mother, take 5 (v2 text)
 06-surrounded.mp3                    Surrounded, keeper take 15 (restructured v2)
+07-praise-is-not-worship.mp3         Praise Is Not Worship, take 8 (lean v4 text)
 
 Later tracks follow the same pattern: NN-title-in-plain-ascii.mp3
