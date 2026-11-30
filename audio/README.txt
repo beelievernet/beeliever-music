@@ -8,5 +8,6 @@ Release MP3s (192k, full tag set embedded). Provenance:
 05-behold-your-mother.mp3            Behold Your Mother, take 5 (v2 text)
 06-surrounded.mp3                    Surrounded, keeper take 15 (restructured v2)
 07-praise-is-not-worship.mp3         Praise Is Not Worship, take 8 (lean v4 text)
+09-whose-sins-you-forgive.mp3        Whose Sins You Forgive, take 3 (v2 text)
 
 Later tracks follow the same pattern: NN-title-in-plain-ascii.mp3
