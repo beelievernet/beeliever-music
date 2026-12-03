@@ -14,4 +14,8 @@ Release MP3s (192k, full tag set embedded). Provenance:
 11-the-bow-is-not-worship.mp3        The Bow Is Not Worship, take 4
 12-while-he-was-still-far-off.mp3    While He Was Still Far Off, take 2 (v2 text)
 
+Cover art: Saint Michael (cover.jpg at the site root), generated
+locally in WanGP (seed 544808889), embedded in all twelve files
+2026-12-03.
+
 Later tracks follow the same pattern: NN-title-in-plain-ascii.mp3
